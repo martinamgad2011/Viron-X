@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Viron-X</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding-bottom: 40px; /* مساحة للشريط */
+}
+
+h1, h2, p, ul {
+    margin: 10px 20px;
+}
+
+/* شريط الأخبار */
+#bottom-bar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 35px;
+    background: #000; /* أسود مثل CTV */
+    color: #FFD700;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+/* الأخبار المتحركة */
+#news-scroll {
+    white-space: nowrap;
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 60s linear infinite; /* بطيء */
+    font-size: 16px;
+    color: #FFD700;
+    flex: 1;
+}
+
+/* الساعة */
+#time-container {
+    position: absolute;
+    right: 10px;
+    font-size: 16px;
+    color: cyan;
+    background: rgba(0,0,0,0.7);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- النسخة الإنجليزية -->
+
+<h1>New Disease: Viron-X</h1>
+
+<h2>What is Viron-X?</h2>
+<p>
+Viron-X is a fictional newly detected disease used for educational purposes. 
+It affects the respiratory system and spreads mainly through close contact.
+</p>
+
+<h2>Symptoms</h2>
+<ul>
+    <li>High fever</li>
+    <li>Dry cough</li>
+    <li>Fatigue</li>
+    <li>Headache</li>
+    <li>Breathing difficulty</li>
+</ul>
+
+<h2>How It Spreads</h2>
+<p>
+It spreads through droplets when an infected person coughs or speaks.
+It can also spread through touching contaminated surfaces.
+</p>
+
+<h2>Treatment</h2>
+<p>
+No full cure exists yet, but symptoms are treated with rest, hydration,
+fever-reducing medicines, and oxygen support if needed.
+</p>
+
+<h2>Prevention</h2>
+<ul>
+    <li>Wash hands regularly</li>
+    <li>Wear masks in crowded places</li>
+    <li>Keep distance from sick people</li>
+    <li>Keep rooms ventilated</li>
+</ul>
+
+<!-- فاصل صغير بين اللغات -->
+
+<hr style="margin: 20px 0; border: 0; border-top: 1px solid #888;">
+
+<!-- النسخة العربية -->
+
+<h1>المرض الجديد: فيرون-إكس</h1>
+
+<h2>ما هو فيرون-إكس؟</h2>
+<p>
+فيرون-إكس هو مرض خيالي تم اكتشافه حديثًا ويستخدم لأغراض تعليمية. 
+يؤثر على الجهاز التنفسي وينتشر بشكل رئيسي عن طريق الاتصال القريب.
+</p>
+
+<h2>الأعراض</h2>
+<ul>
+    <li>ارتفاع شديد في درجة الحرارة</li>
+    <li>سعال جاف</li>
+    <li>إرهاق</li>
+    <li>صداع</li>
+    <li>صعوبة في التنفس</li>
+</ul>
+
+<h2>طرق الانتشار</h2>
+<p>
+ينتشر عن طريق الرذاذ عندما يسعل الشخص المصاب أو يتحدث.
+يمكن أن ينتشر أيضًا عن طريق لمس الأسطح الملوثة.
+</p>
+
+<h2>العلاج</h2>
+<p>
+لا يوجد علاج كامل حتى الآن، لكن يتم علاج الأعراض بالراحة، والترطيب،
+وأدوية خافضة للحرارة، ودعم بالأكسجين إذا لزم الأمر.
+</p>
+
+<h2>الوقاية</h2>
+<ul>
+    <li>غسل اليدين بانتظام</li>
+    <li>ارتداء الكمامات في الأماكن المزدحمة</li>
+    <li>الابتعاد عن المرضى</li>
+    <li>تهوية الغرف</li>
+</ul>
+
+<!-- شريط الأخبار -->
+
+<div id="bottom-bar">
+    <div id="news-scroll">
+         آيفون 17 ينزل في مصر بأسعار تبدأ من 40 ألف جنيه 📱
+         توقعات بـ أمطار وطقس بارد الأسبوع ده 🌧️
+         البرلمان يناقش قوانين اقتصادية جديدة 🏛️
+         منتخب مصر يحقق فوز مهم في مباراة ودية ⚽🏆
+         الدولار يستقر مقابل الجنيه 💵
+         حملة صحية تبدأ اليوم في المدارس 🏫🩺
+         سيارات جديدة تنزل السوق  عروض وخصومات 🚗🔥
+         مباريات اليوم في الدوري الإنجليزي  نتائج سريعة ⚽📰
+         أخبار الدراسة: مواعيد الامتحانات الجديدة 📚✏️
+         أسعار الذهب اليوم و طلعت فجأة  تحديث 🔔💰
+         الدوري المصري الممتاز: الزمالك يفوز على الأهلي 2‑1 ⚽🏆
+         الأرصاد: استمرار الطقس البارد وأمطار متفرقة في القاهرة والإسكندرية 🌦️
+    </div>
+    <div id="time-container">
+        <span id="time"></span>
+    </div>
+</div>
+
+<script>
+// تحديث الساعة كل دقيقة (بدون ثواني)
+function updateTime() {
+    const options = {
+        timeZone: "Africa/Cairo",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true
+    };
+    document.getElementById("time").innerHTML =
+        new Date().toLocaleTimeString("en-US", options);
+}
+
+setInterval(updateTime, 60000);
+updateTime();
+</script>
+
+<br>
+<br>
+
+<div style="text-align: center;">
+  Created by:Martin Amgad Nour
+</div>
+
+</body>
+</html>
